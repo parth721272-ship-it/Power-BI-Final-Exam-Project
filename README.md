@@ -12,7 +12,7 @@ This project analyzes student academic performance, attendance, and behavior usi
 - Present key findings through interactive dashboard visuals.
 
 ## 📂 Dataset
-The project uses the Excel dataset `Practicle Exam Power Bi.xlsx`.
+The report was built using an Excel source dataset. The source workbook is not listed among the files currently stored in this repository; if Power BI requests it during refresh, reconnect the report to the correct source file.
 
 The dataset contains four main tables:
 
